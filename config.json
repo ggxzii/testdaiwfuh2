@@ -1,0 +1,39 @@
+{
+  "prefix": "user",
+  "password_prefix": "APQT",
+  "threads": 1,
+  "use_txt_accounts": false,
+  "txt_accounts": [],
+  "api_provider": "Driftz (vwh/temp-mail)",
+  "tempmail_base_url": "https://api.driftz.net",
+  "api_keys": [],
+  "domains": [
+    "driftz.net",
+    "hacktivc.com",
+    "kuruptd.ink",
+    "lifetalk.us",
+    "vwh.sh",
+    "z44d.pro"
+  ],
+  "enabled_domains": [
+    "driftz.net",
+    "hacktivc.com",
+    "kuruptd.ink",
+    "lifetalk.us",
+    "vwh.sh",
+    "z44d.pro"
+  ],
+  "banned_domains": [],
+  "fake_webview": true,
+  "language_mode": "th-TH",
+  "timezone_id": "TH (Bangkok)",
+  "rotate_profile_per_acc": true,
+  "proxy_type": "HTTP",
+  "proxies_raw": "v2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-j5ejb3i7:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-g99dd33i:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-gcfc7ha8:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-cdkb4443:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-f02jd0gj:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-hh996e25:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-jak62577:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-g0kkj696:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-0h20fhde:b427b239e7\nv2.proxyempire.io:5000:r_37a3f039c7-country-th-sid-f9g89cac:b427b239e7",
+  "rotate_proxy_every_n": 3,
+  "show_webview": true,
+  "country_label": "Thailand",
+  "adb_path": "adb",
+  "garena_package": "com.garena.gas",
+  "clear_app_data": true
+}
